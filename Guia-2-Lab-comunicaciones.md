@@ -1,5 +1,11 @@
 # Guia 2 Laboratotio de comunicaciones 
+## Edilson José Martinez Valbuena
+## Juan José Martinez Parra
+## Michael Andrés Garzón Barbosa
+## Daniel Roberto Beltrán Rodriguez
+
 # Bus de campo
+
 ## Descripción
 
 Para esta entrega de laboratorio se busca conectar mínimo dos microcontroladores, en este caso dos arduinos a través del estándar de comunicación RS-485 (utilizando como módulo rs485 por cada uno). Un arduino actuará como microcontrolador maestro y el otro como microcontrolador esclavo. El maestro se tendrá la función de comunicarse con el computador a través de USB y realizará la medición de corriente eléctrica de un motor DC didáctico (operando sin carga) a través de una resistencia shunt. El valor de la corriente eléctrica la transmite por RS-485 al esclavo y este indicará el valor en el display que opere por el protocolo I2C. Adicionalmente se utiliza un módulo Bluetooth que ayudará con la conexión de la aplicación móvil realizada en appInventor, este módulo estará conectado al microcontrolador maestro y enviará los datos al computador.  
@@ -63,11 +69,22 @@ _**Profibus PA:**_ Se puede referenciar como la ampliación o actualización del
 
 **Código arduino
 
+![image](https://user-images.githubusercontent.com/111095716/190728127-944852ca-48a1-4336-9533-8504469cdffc.png)
+
+![image](https://user-images.githubusercontent.com/111095716/190728168-940263fa-65cd-437b-8d86-5c887ed2db99.png)
+
 **Código App Inventor
+
+![image](https://user-images.githubusercontent.com/111095716/190728056-4cb4832f-cb6c-46ea-b677-dc3fc2405d83.png)
+
+![image](https://user-images.githubusercontent.com/111095716/190728092-f56b2352-0d86-40d0-b3c4-b0bf5d885f95.png)
+
+** Montaje
+![image](https://user-images.githubusercontent.com/111095716/190728001-e5c7c52e-8810-4331-b7fe-309f1c1ac822.png)
 
 ## Conclusiones
 
-Se puede observar que al conectar los dos microcontroladores, en este caso dos arduinos a través del estándar de comunicación RS-485. Un arduino logra establecer una conexión donde uno actua como microcontrolador maestro y el otro como microcontrolador esclavo. El maestro comunica al computador con el motor y  la resistencia shunt (4.84 Ohms), lo cual permite una medición de corriente eléctrica de un motor DC didáctico. El valor de la corriente eléctrica la transmite por RS-485 al esclavo y se indica en mAmperes en el display por el protocolo I2C. Adicionalmente se utiliza un módulo Bluetooth que ayuda con la conexión de la aplicación móvil realizada en appInventor, donde permite ver también el valor de la corriente medida.  
+Se puede observar que al conectar los dos microcontroladores, en este caso dos arduinos a través del estándar de comunicación RS-485. Un arduino logra establecer una conexión donde uno actua como microcontrolador maestro y el otro como microcontrolador esclavo. El maestro comunica al computador con el motor y  la resistencia shunt (4.84 Ohms), lo cual permite una medición de corriente eléctrica de un motor DC didáctico. El valor de la corriente eléctrica la transmite por RS-485 al esclavo y se indica en mAmperes en el display por el protocolo I2C. Adicionalmente se utiliza un módulo Bluetooth que ayuda con la conexión de la aplicación móvil realizada en appInventor, donde permite ver también el valor de la corriente medida. Se pudo observar que los valores obtenidos en mAmperes en promedio son de 150 mA y al medirlo con el amperímetro de 190 mA, pues los efectos de los materiales que hay en la protoboard como cables, protocolos y LSD, tienen cierta resistividad, de allí la disminución de la corriente mostrada en la aplicación y display.
 
 
 ## Bibliografía
