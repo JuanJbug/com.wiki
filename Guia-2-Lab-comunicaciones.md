@@ -67,19 +67,19 @@ _**Profibus PA:**_ Se puede referenciar como la ampliación o actualización del
 
 ## Resultados
 
-**Código arduino
+**Código arduino**
 
 ![image](https://user-images.githubusercontent.com/111095716/190728127-944852ca-48a1-4336-9533-8504469cdffc.png)
 
 ![image](https://user-images.githubusercontent.com/111095716/190728168-940263fa-65cd-437b-8d86-5c887ed2db99.png)
 
-**Código App Inventor
+**Código App Inventor**
 
 ![image](https://user-images.githubusercontent.com/111095716/190728056-4cb4832f-cb6c-46ea-b677-dc3fc2405d83.png)
 
 ![image](https://user-images.githubusercontent.com/111095716/190728092-f56b2352-0d86-40d0-b3c4-b0bf5d885f95.png)
 
-** Montaje
+**Montaje**
 ![image](https://user-images.githubusercontent.com/111095716/190728001-e5c7c52e-8810-4331-b7fe-309f1c1ac822.png)
 
 ## Conclusiones
