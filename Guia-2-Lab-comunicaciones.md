@@ -56,11 +56,18 @@ _**Profibus PA:**_ Se puede referenciar como la ampliación o actualización del
 **Protoboard:** es utilizada comom una herramienta para conectar fácilmente componentes eléctricos y cables entre sí. Tiene forma rectangular con agujeros en ella, donde van a ir conectados los cables el instrumentos para la implementacion.[6]
 > ![image](https://user-images.githubusercontent.com/111095716/184414527-2e2fd53c-d40f-4c20-a148-a928f8563965.png)
 
-**Módulo Bluetooth:**
+**Módulo Bluetooth:** El Módulo Bluetoothse utiliza como instruemento para soportar conexiones inalámbricas a través del protocolo “Bluetooth”. En este caso se comporta como esclavo o maestro, lo que sirve para la conexión. Si algún dispositivo se conecta, el modulo transmite a este todos los datos que recibe desde un microcontrolador y viceversa. [7]
+>![image](https://user-images.githubusercontent.com/111095716/190724009-39bc5c75-6eb4-4452-a068-022a362a9c38.png)
 
-**Módulo I2C:**
+## Resultados
 
-**Display:**
+**Código arduino
+
+**Código App Inventor
+
+## Conclusiones
+
+Se puede observar que al conectar los dos microcontroladores, en este caso dos arduinos a través del estándar de comunicación RS-485. Un arduino logra establecer una conexión donde uno actua como microcontrolador maestro y el otro como microcontrolador esclavo. El maestro comunica al computador con el motor y  la resistencia shunt (4.84 Ohms), lo cual permite una medición de corriente eléctrica de un motor DC didáctico. El valor de la corriente eléctrica la transmite por RS-485 al esclavo y se indica en mAmperes en el display por el protocolo I2C. Adicionalmente se utiliza un módulo Bluetooth que ayuda con la conexión de la aplicación móvil realizada en appInventor, donde permite ver también el valor de la corriente medida.  
 
 
 ## Bibliografía
